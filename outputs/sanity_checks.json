@@ -1,0 +1,12 @@
+{
+ "duplicate copies that disagree on time or amount": 0,
+ "unmapped city names": 0,
+ "order city differs from store city": 0,
+ "refunds without a delivered parent": 0,
+ "refund larger than its order": 0,
+ "night orders before launch": 0,
+ "night orders at stores not open at night": 0,
+ "orders with no experiment group": 0,
+ "free-delivery night orders charged a fee": 0,
+ "control night orders not charged the fee": 0
+}

@@ -1,0 +1,11 @@
+issue,raw_rows_affected,fix
+Duplicate rows,3702,Same order_id exported twice; keep one copy per order_id
+  of which copies differ only by UTC/IST stamp,1547,A full-row DISTINCT would miss these; dedupe on order_id
+UTC timestamps,102224,All legacy_pos rows; add 5h30m to get IST
+  of which change day/night label after the fix,17710,Would sit in the wrong window if left in UTC
+City spelling variants,102359,9 variants mapped to 4 cities (TRIM + lower + map)
+  of which have a trailing space,20665,Invisible in most viewers; TRIM before mapping
+Test orders,917,"is_test = True, customer C_TEST_QA, GMV 1; removed (17 were also duplicates)"
+Refunds as negative rows,10128,"Joined to the parent order as refund_gmv, not counted as orders"
+  of which (after dedup) belong to a night order but are stamped as day,1357,Refund rows are stamped 6h after the order; use the parent's time
+Cancelled orders,8793,"Kept in orders_clean, excluded from delivered metrics"

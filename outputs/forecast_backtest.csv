@@ -1,0 +1,5 @@
+model,mape_pct
+Mean of last 28 nights,3.5729626223064503
+"Weekday mean, last 4 weeks",3.902486721748233
+"Exponential smoothing, damped trend",4.111036796016078
+Same night last week,4.151012922561045

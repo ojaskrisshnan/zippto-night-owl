@@ -1,0 +1,4 @@
+-- Q3. Share of orders since launch that are night orders
+SELECT count(*) FILTER (is_night) AS night_orders, count(*) AS all_orders,
+       round(100.0 * count(*) FILTER (is_night) / count(*), 2) AS night_share_pct
+FROM fact_orders WHERE since_launch;
