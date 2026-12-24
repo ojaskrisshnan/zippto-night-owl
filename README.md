@@ -7,7 +7,7 @@
 - **Report (PDF, memo on page 1):** [report/zippto_night_owl_report.pdf](report/zippto_night_owl_report.pdf)
 - **CFO memo (1 page):** [report/cfo_memo.pdf](report/cfo_memo.pdf)
 - **Answers to the 12 questions, with queries:** [outputs/answer_table.md](outputs/answer_table.md)
-- **Live dashboard:** _add the Streamlit link here_
+- **Live dashboard:** https://zippto-night-owl-fe6zvywax7b96resxz3fye.streamlit.app/
 
 ## Where each requirement is
 
