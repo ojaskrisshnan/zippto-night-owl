@@ -7,6 +7,7 @@
 - **Report (PDF, memo on page 1):** [report/zippto_night_owl_report.pdf](report/zippto_night_owl_report.pdf)
 - **CFO memo (1 page):** [report/cfo_memo.pdf](report/cfo_memo.pdf)
 - **Answers to the 12 questions, with queries:** [outputs/answer_table.md](outputs/answer_table.md)
+- **Excel check of one city, from raw rows:** [checks/hyderabad_excel_check.xlsx](checks/hyderabad_excel_check.xlsx)
 - **Live dashboard:** https://zippto-night-owl-fe6zvywax7b96resxz3fye.streamlit.app/
 
 ## Where each requirement is
@@ -19,7 +20,7 @@
 | M4 Experiment | Section 4 | `src/experiment.py` |
 | M5 Dashboard | | `app/streamlit_app.py` |
 | M6 CFO memo | Page 1 | `src/make_report.py` |
-| M7 AI judgment | Section 6 | |
+| M7 AI judgment | Section 6 | `src/crosscheck.py`, `src/make_excel_check.py` |
 | Bonus: day orders, forecast, ask the data | Section 5 | `src/decision.py`, `app/ask.py` |
 
 ## Run it
@@ -40,6 +41,7 @@ python src/crosscheck.py    # recompute all 12 in pandas and compare
 python src/experiment.py
 python src/decision.py
 python src/make_report.py
+python src/make_excel_check.py  # then open and save the workbook in Excel
 ```
 
 ## Choices that affect the numbers

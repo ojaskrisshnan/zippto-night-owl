@@ -254,7 +254,9 @@ def report():
           p("<b>Where AI helped.</b> Claude Code (Claude Opus) profiled the data, wrote the SQL, Python and dashboard, and drafted this report and memo."),
           p("<b>How the output was checked.</b>"),
           *bullets(["All 12 answers were recomputed in pandas from the raw CSVs, sharing no code with the SQL. All match (<font face='Courier'>src/crosscheck.py</font>).",
+                    "Hyderabad, the worst city, was recalculated in Microsoft Excel from its 60,187 raw rows. Excel formulas redo the de-duplication, IST conversion, refund matching and margin, and all 14 figures match the SQL, including -₹52.14 per night order (<font face='Courier'>checks/hyderabad_excel_check.xlsx</font>).",
                     "Ten data checks stop the pipeline if any fails, and the row counts must reconcile from raw to final.", "The confidence interval for the lift was confirmed with a bootstrap.", "The dashboard's headline figures were compared with the answer table, for all orders and for nights only."]),
+          p("Claude Code also wrote these checks. They show that the arithmetic is right under the brief's definitions, not that every definition is the right one for the business."),
           p("<b>Where it was wrong.</b> The AI's first city clean-up listed the spellings it saw in a summary and missed that two of them end in a space (“bengaluru ” and “hyderabad ”). "
             "Its check then reported 20,397 rows whose city disagreed with their store. That looked like a new data problem, but store, rider and customer city all agreed with each other, so the label was at fault. A cross-tab against store city exposed the leftover labels, and the SQL now trims before mapping."),
           p("It also first joined refunds on <font face='Courier'>order_id</font>, as the brief describes, and matched none of the 10,128 refund rows. The refund IDs carry an “-R” suffix, which has to be removed first.")]
